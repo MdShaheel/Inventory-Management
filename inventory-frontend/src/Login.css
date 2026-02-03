@@ -1,0 +1,177 @@
+/* Whole Page Container */
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.app-header {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 25px;
+  left: 30px;
+}
+.logo-img{
+  height: 60px;
+  width: 60px;
+}
+.app-header2 {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  padding-left: 68px;
+}
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #ff0000; 
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+}
+.logo2{
+  font-size: 25px;
+  font-weight: bold;
+
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+}
+.Login-container {
+  display: flex;
+  height: 100vh;
+  background: #ddedaa ; /* Light gray */
+  font-family: Arial, sans-serif;
+}
+
+/* Left Section */
+.left-section {
+  flex: 1;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.left-section h1 {
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 0.9;
+  margin-bottom: 20px;
+  padding-left: 80px;
+}
+#head{
+    color: #ff0000;
+}
+.left-section p {
+  font-size: 18px;
+  color: #444;
+  line-height: 1.6;
+  max-width: 450px;
+  padding-left: 85px;
+}
+
+/* Right Section (Form) */
+.right-section {
+  flex: 1;
+  background: #ddedaa;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+}
+
+.right-section h2 {
+  margin-bottom: 25px;
+  font-size: 25px;
+
+  padding-left: 80px;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-left: 80px;
+}
+
+input {
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  width: 350px;
+}
+
+input:focus {
+  border-color: #e53935;
+}
+
+/* Button */
+button {
+  padding: 12px;
+  font-size: 17px;
+  width: 380px;
+  border: none;
+  border-radius: 6px;
+  background: #e53935; /* Red */
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #c62828;
+}
+
+/* Signup Text */
+.Signup-link {
+  margin-top: 15px;
+  font-size: 14px;
+  padding-left: 80px;
+}
+
+.Signup-link a {
+  color: #e53935;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.Signup-link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive (Mobile) */
+@media (max-width: 800px) {
+  .Login-container {
+    flex-direction: column;
+  }
+
+  .left-section,
+  .right-section {
+    width: 100%;
+    padding: 40px;
+    text-align: center;
+  }
+
+  .left-section h1 {
+    font-size: 32px;
+  }
+}
+.eye-icon {
+  position: absolute;
+  right: 12px;    
+  top: 50%;               
+  transform: translateY(-50%);
+  color: #666;
+  cursor: pointer;
+  font-size: 18px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.eye-icon:hover {
+  color: #e53935;
+  transform: translateY(-50%) scale(1.1);
+}

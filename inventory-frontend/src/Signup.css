@@ -1,0 +1,249 @@
+/* Whole Page Container */
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.app-header {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 25px;
+  left: 30px;
+}
+.logo-img{
+  height: 60px;
+  width: 60px;
+}
+.app-header2 {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  padding-left: 68px;
+}
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #ff0000; 
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+}
+.logo2{
+  font-size: 25px;
+  font-weight: bold;
+
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+}
+.signup-container {
+  display: flex;
+  height: 100vh;
+  background: #ddedaa ; 
+  font-family: Arial, sans-serif;
+}
+
+/* Left Section */
+.left-section {
+  flex: 1;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.left-section h1 {
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 0.9;
+  margin-bottom: 20px;
+  padding-left: 80px;
+}
+#head{
+    color: #ff0000;
+}
+.left-section p {
+  font-size: 18px;
+  color: #444;
+  line-height: 1.6;
+  max-width: 450px;
+  padding-left: 85px;
+}
+/*Right-sectionmo*/
+.right-section {
+  flex: 1;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+}
+
+.right-section h2 {
+  margin-bottom: 25px;
+  font-size: 25px;
+
+  padding-left: 80px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-left: 80px;
+}
+
+input {
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  width: 380px;
+}
+
+input:focus {
+  border-color: #e53935;
+}
+
+
+button {
+  padding: 12px;
+  font-size: 17px;
+  width: 380px;
+  border: none;
+  border-radius: 6px;
+  background: #e53935; 
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #c62828;
+}
+
+.login-link {
+  margin-top: 15px;
+  font-size: 14px;
+  padding-left: 80px;
+}
+
+.login-link a {
+  color: #e53935;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 800px) {
+
+  .mainheader {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 15px 0;
+    margin-bottom: 20px;
+  }
+
+  .app-header {
+    position: relative;
+    top: 0;
+    left: 0;
+  }
+
+  .logo-img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .app-header2 {
+    position: relative;
+    top: 0;
+    left: 0;
+    padding-left: 10px;
+    text-align: left;
+  }
+
+  .logo {
+    font-size: 22px;
+    line-height: 1;
+  }
+
+  .logo2 {
+    font-size: 24px;
+    line-height: 1;
+  }
+}
+.error-text {
+  color: red;
+  font-size: 13px;
+  margin-top: -8px;
+  font-weight: 30;
+  margin-bottom: 8px;
+  text-align: left;
+  padding-left: 8px;
+}
+.error-text2{
+  color: rgb(0, 250, 33);
+  font-size: 13px;
+  margin-top: -8px;
+  font-weight: 30;
+  margin-bottom: 8px;
+  text-align: left;
+  padding-left: 8px;
+}
+
+@media (max-width: 800px) {
+  .error-text {
+    padding-left: 0;
+    text-align: center;
+  }
+}
+
+.password-container,
+.cpassword-container {
+  position: relative;
+  width: 380px;
+}
+
+.password-container input,
+.cpassword-container input {
+  width: 100%;
+  padding: 12px 20px 12px 15px; 
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #666;
+  cursor: pointer;
+  font-size: 18px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.eye-icon:hover {
+  color: #e53935;
+  transform: translateY(-50%) scale(1.1);
+}
+
+
+@media (max-width: 800px) {
+  .password-container,
+  .cpassword-container {
+    width: 100%;
+  }
+}
+
